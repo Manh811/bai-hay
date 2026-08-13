@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư Viện Ảnh Tương Tác - Tiếp Cận Bàn Phím</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<!-- Bước 8: Thêm trình nghe onload khi trang web tải xong -->
+<body onload="initializeGallery()">
+
+  <header>
+    <h1>Thư Viện Ảnh Tương Tác (Accessibility Enhanced)</h1>
+    <p>Di chuột hoặc nhấn phím Tab để điều hướng qua các bức ảnh</p>
+  </header>
+
+  <main>
+    <!-- Khung xem trước hình ảnh chính -->
+    <div id="image">
+      Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+
+    <!-- Bước 2: Bao gồm đúng 6 hình ảnh có đầy đủ văn bản thay thế (alt) -->
+    <!-- Bước 6: Thêm trình nghe onfocus, onblur bên cạnh onmouseover, onmouseleave -->
+    <div class="gallery">
+      <img class="preview" 
+           alt="Rừng cây mùa thu lá vàng" 
+           src="https://picsum.photos/id/1016/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview" 
+           alt="Bãi biển hoàng hôn thơ mộng" 
+           src="https://picsum.photos/id/1025/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview" 
+           alt="Dãy núi tuyết phủ hùng vĩ" 
+           src="https://picsum.photos/id/1036/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview" 
+           alt="Con đường nhỏ xuyên rừng thông" 
+           src="https://picsum.photos/id/1039/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview" 
+           alt="Ngôi nhà gỗ bên bờ hồ xanh" 
+           src="https://picsum.photos/id/1040/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview" 
+           alt="Thành phố lên đèn về đêm" 
+           src="https://picsum.photos/id/1050/800/600" 
+           onmouseover="upDate(this)" 
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+</body>
+</html>
